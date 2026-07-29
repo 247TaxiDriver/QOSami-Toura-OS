@@ -1,0 +1,49 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		/* Begin PBXFileReference section */
+		33A2F1A02C8B1E2E00F1E2A3 /* SovereignCore.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SovereignCore.m; sourceTree = "<group>"; };
+		33A2F1A12C8B1E2E00F1E2A3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		/* End PBXFileReference section */
+
+		/* Begin PBXGroup section */
+		33A2F19F2C8B1E2E00F1E2A3 = {
+			isa = PBXGroup;
+			children = (
+				33A2F1A02C8B1E2E00F1E2A3 /* SovereignCore.m */,
+				33A2F1A12C8B1E2E00F1E2A3 /* Info.plist */,
+			);
+			sourceTree = "<group>";
+		};
+		/* End PBXGroup section */
+
+		/* Begin PBXProject section */
+		33A2F19E2C8B1E2E00F1E2A3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 33A2F1A22C8B1E2E00F1E2A3 /* Build configuration list for PBXProject "QOSamiTouraOS" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 33A2F19F2C8B1E2E00F1E2A3;
+			productRefGroup = 33A2F19F2C8B1E2E00F1E2A3;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+			);
+		};
+		/* End PBXProject section */
+	};
+	rootObject = 33A2F19E2C8B1E2E00F1E2A3;
+}
